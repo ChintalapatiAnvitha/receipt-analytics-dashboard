@@ -1,0 +1,14 @@
+MOVIESNOW STREAMING
+Account: MS-998877
+Email: user@example.com
+
+Billing Date: 08/05/2025
+Subscription: Premium Plan
+
+Monthly Fee                         $14.99
+HD Add-on                            $3.00
+Taxes & Fees                         $1.20
+
+TOTAL AMOUNT PAID                   $19.19
+
+Next Billing Date: 09/05/2025

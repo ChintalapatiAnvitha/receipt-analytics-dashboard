@@ -1,0 +1,17 @@
+FITLIFE GYM & WELLNESS
+Member ID: 55667788
+Member Name: Jane Smith
+
+Invoice Date: 08/01/2025
+Membership Period: 08/01/2025 – 08/31/2025
+
+Monthly Membership Fee               $29.99
+Locker Rental                         $5.00
+Guest Pass (1)                        $10.00
+
+SUBTOTAL                              $44.99
+Taxes (5%)                             $2.25
+
+TOTAL DUE                             $47.24
+
+Please pay by 08/10/2025

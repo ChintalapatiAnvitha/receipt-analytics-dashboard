@@ -1,0 +1,15 @@
+SAFEHOME INSURANCE
+Policy No: SH-102938
+Insured: John Doe
+Property: 123 Elm Street, City, State 54321
+
+Billing Period: 07/01/2025 – 07/01/2026
+
+Annual Premium                      $600.00
+Discounts                           -$50.00
+Processing Fee                       $10.00
+Taxes & Fees                         $15.00
+
+TOTAL AMOUNT DUE                    $575.00
+
+Due Date: 07/15/2025

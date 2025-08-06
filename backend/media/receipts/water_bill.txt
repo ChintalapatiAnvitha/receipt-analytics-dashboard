@@ -1,0 +1,20 @@
+AQUA WATER WORKS
+Account No: 123456789
+Service Location: 456 Oak Avenue, City, State 67890
+
+Period: 07/01/2025 – 07/31/2025
+
+Meter Readings:
+Start: 2,450 gallons
+End:   2,750 gallons
+Usage: 300 gallons
+
+Water Service Charge                    $15.00
+Sewer Service Charge                    $10.00
+Stormwater Charge                        $5.00
+Taxes & Surcharges                       $3.25
+
+TOTAL AMOUNT DUE                       $33.25
+
+Please pay by 08/20/2025
+Visit www.aquaworks.example to view details.

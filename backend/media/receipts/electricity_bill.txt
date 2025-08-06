@@ -1,0 +1,22 @@
+CITY POWER & LIGHT
+Account: 987654321
+Service Address: 123 Elm Street, City, State 54321
+
+Billing Period: 07/01/2025 – 07/31/2025
+Meter Number: 56789012
+
+Usage Details:
+Previous Reading:    15,000 kWh
+Current Reading:     15,350 kWh
+Total Usage:         350 kWh
+
+Charges:
+Energy Charge (350 kWh x $0.12)        $42.00
+Delivery Charge                         $8.50
+Taxes & Fees                            $5.30
+
+TOTAL AMOUNT DUE                       $55.80
+
+Due Date: 08/15/2025
+
+Thank you for your prompt payment!
